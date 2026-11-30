@@ -121,9 +121,12 @@
   //  "kv_namespaces": [{ "binding": "KV" }],
   //
   // ▶ 方案 B：D1（关系型，可与 Go 后端共享库）
-  // "d1_databases": [
-  //   { "binding": "DB", "database_name": "openlist", "database_id": "" }
-  // ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_id": "0403a63a-fcd2-4d4c-a811-19c66bd3fdda"
+    }
+  ],
   //
   // ▶ 方案 C：Durable Objects（内置 SQLite，强一致）
   //   注意：DO 需要 migrations，且删除成本高，适合单租户部署。
